@@ -1,0 +1,30 @@
+.card {
+    width: 70%;
+    margin: 40px auto;
+    padding: 30px;
+    background: rgb(173, 189, 241); 
+    backdrop-filter: blur(10px); 
+    border-radius: 20px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+}
+
+.card h2 {
+    text-align: center;
+    color: #2d3436;
+}
+
+.card p {
+    text-align: center;
+    color: #444;
+}
+
+.card img {
+    display: block;
+    margin: 20px auto;
+    border-radius: 15px;
+    transition: transform 0.3s ease;
+}
+
+.card img:hover {
+    transform: scale(1.05);
+}
